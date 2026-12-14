@@ -21,7 +21,7 @@ malloc_in_c/
 Clone the repo to your local machine
 
 ```bash
-https://github.com/ChamalInd/malloc_in_c.git
+git clone https://github.com/ChamalInd/malloc_in_c.git
 cd malloc_in_c
 ```
 
